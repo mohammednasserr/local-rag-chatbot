@@ -1,78 +1,51 @@
-Local RAG Chatbot
+# Local RAG Chatbot
 
-
-
-A local Retrieval-Augmented Generation (RAG) application that allows users to upload documents and ask questions based strictly on their content.
-
-
-
+A local Retrieval-Augmented Generation (RAG) application that allows users to upload documents and ask questions based strictly on their content.  
 The system runs fully offline using local models, with no external APIs, no API keys, and no usage limits.
 
+---
 
+**Features**
+- Document-based question answering  
+- PDF and DOCX document ingestion  
+- Semantic search using embeddings  
+- Vector database for fast retrieval  
+- Local LLM inference with Ollama  
+- Fully offline execution  
+- Guardrails to prevent hallucination  
 
-Features
+---
 
-\- Document-based question answering
+**Requirements**
+- Python 3.13+  
+- Ollama  
 
-\- PDF and DOCX document ingestion
+---
 
-\- Semantic search using embeddings
+**Setup**
+1. Create a virtual environment  
+   `python -m venv venv`
 
-\- Vector database for fast retrieval
+2. Activate the environment  
 
-\- Local LLM inference with Ollama
+   Windows  
+   `venv\Scripts\activate`
 
-\- Offline execution
+   Linux / macOS  
+   `source venv/bin/activate`
 
-\- Guardrails to prevent hallucination
+3. Install dependencies  
+   `pip install -r requirements.txt`
 
+4. Start Ollama  
+   `ollama serve`
 
+5. Run the application  
+   `python main.py`
 
-Requirements
+---
 
-\- Python 3.13+
-
-\- Ollama
-
-
-
-Setup
-
-1\. Create a virtual environment
-
-&nbsp;  python -m venv venv
-
-
-
-2\. Activate the environment
-
-
-
-&nbsp;  Windows
-
-&nbsp;  venv\\Scripts\\activate
-
-
-
-&nbsp;  Linux or macOS
-
-&nbsp;  source venv/bin/activate
-
-
-
-3\. Install dependencies
-
-&nbsp;  pip install -r requirements.txt
-
-
-
-4\. Start Ollama
-
-&nbsp;  ollama serve
-
-
-
-5\. Run the app
-
-&nbsp;  python main.py
-
+**Usage**
+- Upload a PDF or DOCX document  
+- Ask questions related to the uploaded content  
+- The system answers only if the information exists in the document  
